@@ -38,30 +38,8 @@ MongoDB (Mongoose)
 OpenAI API (Hints)
 
 📁 Project Structure
-cipher-sql-studio/
-│
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   ├── models/
-│   │   ├── utils/
-│   │   ├── seed/
-│   ├── package.json
-│   └── .env (NOT INCLUDED)
-│
-├── frontend/
-│   ├── src/
-│   │   ├── pages/
-│   │   ├── components/
-│   │   ├── services/
-│   │   ├── styles/
-│   ├── package.json
-│   ├── .env (NOT INCLUDED)
-│
-└── README.md
+<img width="279" height="498" alt="image" src="https://github.com/user-attachments/assets/9e652f04-8dd9-43ef-a957-ff858cddfb9a" />
+
 
 
 ⚙️ Environment Variables
