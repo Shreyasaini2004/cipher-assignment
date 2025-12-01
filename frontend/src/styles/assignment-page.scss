@@ -1,0 +1,75 @@
+.assignment-page {
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+}
+
+/* LEFT SIDE */
+.left-section {
+  width: 35%;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+}
+
+.description {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.hint-btn {
+  margin-top: 15px;
+  background: #4b7bec;
+  color: white;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hint-box {
+  margin-top: 10px;
+  background: #fff4c2;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* RIGHT SIDE */
+.right-section {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Run button below editor */
+.run-btn {
+  margin-top: 15px;
+  width: 120px;
+  padding: 10px;
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Error box */
+.error-box {
+  margin-top: 10px;
+  padding: 10px;
+  background: #ffe2e2;
+  border-left: 4px solid #ff4d4d;
+  border-radius: 6px;
+}
+
+/* No results box */
+.no-results {
+  margin-top: 15px;
+  padding: 12px;
+  background: #efefef;
+  border-radius: 6px;
+  font-style: italic;
+}
