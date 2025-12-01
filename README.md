@@ -4,6 +4,7 @@ A Full-Stack SQL Learning & Query Execution Platform
 CipherSQL Studio is a full-stack web application designed to help users practice SQL queries based on predefined assignments. It includes sample datasets, live SQL execution, hints powered by AI, and a clean UI with filters and difficulty labels.
 
 🚀 Features
+
 🔹 Frontend
 Modern UI using React + Vite
 Assignment listing with:
@@ -62,17 +63,26 @@ cipher-sql-studio/
 │
 └── README.md
 
+
 ⚙️ Environment Variables
 Backend .env
+
 MONGO_URL=mongodb://localhost:27017/cipher-sql
+
 PG_HOST=localhost
+
 PG_PORT=5432
+
 PG_USER=postgres
+
 PG_PASSWORD=YOUR_PASSWORD
+
 PG_DATABASE=cipher
+
 OPENAI_API_KEY=your_key_here
 
 Frontend .env
+
 VITE_API_BASE=http://localhost:5000
 
 ⚠️ Note: Do NOT upload .env files to GitHub.
